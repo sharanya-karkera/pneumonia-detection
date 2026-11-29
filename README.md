@@ -76,5 +76,3 @@ Pneumonia is a lung infection that inflames the air sacs, which may fill with fl
 3. Create your own Kaggle API key (Kaggle -> Settings -> API) and upload `kaggle.json` when asked.
 4. Run all cells in order.
 
-## Disclaimer
-This is an educational project and is not intended for medical diagnosis.
